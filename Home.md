@@ -186,12 +186,12 @@ print (Findgcd(210, 420, 630))
 The function `Findgcd` takes three arguments `x, y,` and `z` and calculates the greatest common divisor (GCD) of these three numbers using the Euclidean algorithm.
 
 The Euclidean algorithm is an efficient method for finding the greatest common divisor (GCD) of two or more numbers. It works by repeatedly applying the following steps:
-
-1.Divide the larger number by the smaller number and find the remainder.
-2.If the remainder is zero, the smaller number is the GCD.
-3.If the remainder is non-zero, repeat the process with the smaller number and the remainder.
-4.In the function `Findgcd`, the variables `x, y,` and z are initialized to the values `210, 420`, and `630`, respectively. The function then enters a while loop that continues until` y` is zero.
-
+<ul>
+<li>1.Divide the larger number by the smaller number and find the remainder.</li>
+<li>2.If the remainder is zero, the smaller number is the GCD.</li>
+<li>3.If the remainder is non-zero, repeat the process with the smaller number and the remainder.</li>
+<li>4.In the function `Findgcd`, the variables `x, y,` and z are initialized to the values `210, 420`, and `630`, respectively. The function then enters a while loop that continues until` y` is zero. </li>
+</ul>
 Inside the while loop, the values of `x` and `y` are swapped and `x` is updated to be the remainder of `x` divided by `y`. This is done using the line `x, y = y, x % y`. The same process is repeated for `x` and `z`, with `x` being updated to the remainder of `x` divided by `z` using the line `x, z = z, x % z`.
 
 Finally, the function returns `x`, which is the GCD of the three numbers. When the function is called with the initial values `210, 420,` and `630`, it will return the GCD of these three numbers, which is 30.
