@@ -43,3 +43,37 @@ If the user enters **`23`** as the value for **`z`**, the program will print:
 the number is divisible by **`11`** False. This program can be modified to check for divisibility by other numbers by replacing the value of **`11`** with the desired number in the modulo operator.
 
 ---
+## factors.py
+**Code:**
+```
+# -*- coding: utf-8 -*-
+"""
+Spyder Editor
+Author : Mwangi
+Purpose : a simple factor function
+"""
+def factor(a,b):
+    if b % a == 0:
+        return True
+    else:
+        return False
+factor()
+```
+This code defines a function called factor that takes two arguments, **`a`** and **`b`**. The function checks if **`a`** is **`a`** factor of **`b`** by using the modulo operator **`(%)`** . If the remainder of **`b`** divided by **`a`** is **`0`**, then **`a`** is a factor of **`b`** and the function returns **`True`**. If the remainder is not **`0`**, then **`a`** is not a factor of b and the function returns **`False`**.
+
+To use this function, you need to call it and pass in values for **`a`** and **`b`** as arguments. For example:
+
+**Code**
+```
+is_factor = factor(3, 9)
+print(is_factor)
+This will print True because **`3`** is a factor of **`9`**.
+```
+**Code**
+```
+is_factor = factor(4, 9)
+print(is_factor)
+```
+This will print **`False`** because **`4`** is not a factor of **`9`**.
+
+Note that the **`factor()`** function call at the end of the code is missing arguments and will result in an error when the code is run.
