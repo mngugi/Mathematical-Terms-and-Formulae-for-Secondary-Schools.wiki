@@ -187,12 +187,51 @@ The function `Findgcd` takes three arguments `x, y,` and `z` and calculates the 
 
 The Euclidean algorithm is an efficient method for finding the greatest common divisor (GCD) of two or more numbers. It works by repeatedly applying the following steps:
 <ul>
-<li>1.Divide the larger number by the smaller number and find the remainder.</li>
-<li>2.If the remainder is zero, the smaller number is the GCD.</li>
-<li>3.If the remainder is non-zero, repeat the process with the smaller number and the remainder.</li>
-<li>4.In the function `Findgcd`, the variables `x, y,` and z are initialized to the values `210, 420`, and `630`, respectively. The function then enters a while loop that continues until` y` is zero. </li>
+<li>Divide the larger number by the smaller number and find the remainder.</li>
+<li>If the remainder is zero, the smaller number is the GCD.</li>
+<li>If the remainder is non-zero, repeat the process with the smaller number and the remainder.</li>
+<li>In the function `Findgcd`, the variables `x, y,` and z are initialized to the values `210, 420`, and `630`, respectively. The function then enters a while loop that continues until` y` is zero. </li>
 </ul>
 Inside the while loop, the values of `x` and `y` are swapped and `x` is updated to be the remainder of `x` divided by `y`. This is done using the line `x, y = y, x % y`. The same process is repeated for `x` and `z`, with `x` being updated to the remainder of `x` divided by `z` using the line `x, z = z, x % z`.
 
 Finally, the function returns `x`, which is the GCD of the three numbers. When the function is called with the initial values `210, 420,` and `630`, it will return the GCD of these three numbers, which is 30.
 
+## gcd3.py
+**Code:**
+```python
+# -*- coding: utf-8 -*-
+"""
+Created on Sat Jun 22 14:47:20 2019
+Author:Mwangi
+Purpose: A program to get gcd , this program takes 3 arguments 
+the main purpose is to write a program that can take ... n arguments
+"""
+def findgcd(x,y,z):
+    if x > y:
+        number = y, z
+    else:
+        number = x
+
+        
+    for i in range (1, number+1):
+        if((x % i == 0) and (y % i == 0) and (z % i == 0)):
+            gcd = i
+            
+    return gcd
+
+i = 330
+j = 462
+h = 792
+
+print ("the gcd for 330,462,792 is: ", end="" )
+print (findgcd(330,462,792))       
+```
+The function `findgcd` takes three arguments `x, y,` and `z` and calculates the greatest common divisor (GCD) of these three numbers.
+
+Inside the function, an if statement checks whether `x` is greater than `y`. If it is, the number variable is set to `y` and `z`. If `x` is not greater than `y`, number is set to `x`.
+
+Then, the function enters a for loop that iterates over the range `1 to number+1`. Inside the for loop, an if statement checks whether the remainder of `x` divided by `i`, the remainder of `y` divided by `i`, and the remainder of `z` divided by `i` are all zero. If they are, the `gcd` variable is set to `i`.
+
+Finally, the function returns `gcd`, which is the GCD of the three numbers. When the function is called with the initial values `330, 462, and 792`, it will return the GCD of these three numbers, which is `6`.
+
+To make the function more general and able to accept any number of arguments, you can change the function definition to def `findgcd(*args)` and modify the for loop to iterate over args instead of a fixed range. This will allow the function to work with any number of arguments.
