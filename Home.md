@@ -266,8 +266,8 @@ When the program is run, it will print the LCM of `15` and `20`, which is `60`.
 
 Note that the lcm function in the math module can also be used to calculate the LCM of two or more numbers. For example, to calculate the LCM of `15, 20, and 30`, you can use the following code:
 
-Code
-```pytho
+**Code**
+```python
 import math
 
 a = 15
@@ -346,3 +346,44 @@ import n2w
 print(n2w.convert_to_currency(12345.67))
 
 ```
+## numstowords.py
+**Code:**
+```python
+# -*- coding: utf-8 -*-
+"""
+Created on Sun Jun  9 21:27:32 2019
+Author: mwangi
+Purpose :  a simple program to convert words to numbers using num2words
+"""
+# pip install num2words
+
+from num2words import num2words
+num2words(456)
+```
+The `num2words` function from the num2words module converts a number into words. The function takes a single argument, which is the number to be converted.
+
+In this program, the num2words function is called with the argument 456. When the program is run, it will print the string "four hundred fifty-six".
+
+Note that the num2words module provides several options for customizing the output of the `num2words `function. For example, you can specify the language, the currency, and the decimal representation of the number.
+
+To convert the number `456` into German words, you can use the following code:
+
+**Code**
+```python
+from num2words import num2words
+
+num2words(456, lang='de')
+
+```
+This will print the string "vierhundertsechsundfünfzig".
+
+To convert the number 456.78 into words in the form of a currency, you can use the following code:
+
+**Code**
+```python
+from num2words import num2words
+
+num2words(456.78, to='currency')
+
+```
+This will print the string "four hundred fifty-six dollars and seventy-eight cents".
