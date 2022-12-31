@@ -37,10 +37,9 @@ print ('the number is divisible by 11', result)
 This code prompts the user to enter a number, **`z`**, and then checks if **`z`** is divisible by **`11`** using the modulo operator **`(%)`**. The modulo operator returns the remainder of the division of z by 11. If the remainder is 0, then z is divisible by 11. The result of the divisibility test is stored in the variable result and printed to the screen.
 
 For example, if the user enters **`22`** as the value for **`z`**, the program will print:
-the number is divisible by **`11`** True
+the number is divisible by **`11`** True.
 
 If the user enters **`23`** as the value for **`z`**, the program will print:
-the number is divisible by 11 False
+the number is divisible by **`11`** False. This program can be modified to check for divisibility by other numbers by replacing the value of **`11`** with the desired number in the modulo operator.
 
-This program can be modified to check for divisibility by other numbers by replacing the value of **`11`** with the desired number in the modulo operator.
 ---
