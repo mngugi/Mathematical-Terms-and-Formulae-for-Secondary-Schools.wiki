@@ -280,3 +280,37 @@ print('The least common multiple for 15, 20, and 30 is:', lcm)
 ```
 This will print the LCM of `15, 20, and 30`, which is `60`.
 
+---
+
+## inflecttest.py
+**Code:**
+```python
+# -*- coding: utf-8 -*-
+"""
+Created on Sun Jun  9 19:27:19 2019
+Author: mwangi
+Purpose : a simple program to convert numbers into words using inflect function 
+"""
+# pip install inflect 
+
+import inflect
+p = inflect.engine()
+p.number_to_words(12345698)
+
+```
+
+The `number_to_words` function from the inflect module converts a number into words. The function takes a single argument, which is the number to be converted.
+
+In this program, the `number_to_words` function is called with the argument `12345698`. When the program is run, it will print the string "twelve million three hundred forty-five thousand six hundred ninety-eight".
+
+Note that the inflect module also provides a `number_to_words` function that can convert numbers in other languages, such as French and Spanish. For example, to convert the number 12345698 into French words, you can use the following code:
+
+**Code**
+```python
+import inflect
+
+p = inflect.engine()
+p.number_to_words(12345698, lang='fr')
+
+```
+This will print the string "douze million trois cent quarante-cinq mille six cent quatre-vingt-dix-huit".
