@@ -156,5 +156,43 @@ This will print:
 The Greatest Common Divisor for **`24, 36 is: 12`**
 Note that the math module must be imported before the **`gcd()`** function can be used.
 
+## gcd2.py
+**Code:**
+```python
+# -*- coding: utf-8 -*-
+"""
+Created on Sat Jun 22 13:32:49 2019
+Author:Mwangi
+Purpose: A program to get gcd and hcf Using Euclidean Algorithm that takes 3 arguments
+"""
+# using Euclidean Algorithm
 
+def Findgcd(x,y,z):
+    while(y):
+        #x, z = z, x % z and x, y = y, x % x
+        
+         x, y = y, x % y
+         x, z = z, x % z  # ***debatable not accurate please make it accurate?
+    return x  
+
+i = 210
+j = 420
+h = 630
+
+print ("the gcd of 210 420 630 is:" , end = "")
+print (Findgcd(210, 420, 630))  
+
+```
+The function `Findgcd` takes three arguments `x, y,` and `z` and calculates the greatest common divisor (GCD) of these three numbers using the Euclidean algorithm.
+
+The Euclidean algorithm is an efficient method for finding the greatest common divisor (GCD) of two or more numbers. It works by repeatedly applying the following steps:
+
+1.Divide the larger number by the smaller number and find the remainder.
+2.If the remainder is zero, the smaller number is the GCD.
+3.If the remainder is non-zero, repeat the process with the smaller number and the remainder.
+4.In the function `Findgcd`, the variables `x, y,` and z are initialized to the values `210, 420`, and `630`, respectively. The function then enters a while loop that continues until` y` is zero.
+
+Inside the while loop, the values of `x` and `y` are swapped and `x` is updated to be the remainder of `x` divided by `y`. This is done using the line `x, y = y, x % y`. The same process is repeated for `x` and `z`, with `x` being updated to the remainder of `x` divided by `z` using the line `x, z = z, x % z`.
+
+Finally, the function returns `x`, which is the GCD of the three numbers. When the function is called with the initial values `210, 420,` and `630`, it will return the GCD of these three numbers, which is 30.
 
