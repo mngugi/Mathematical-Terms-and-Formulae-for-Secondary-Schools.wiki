@@ -119,11 +119,12 @@ This will print:
 **`1 2 3 6`**
 
 **code**
+
 ```python
 factor(10)
+
 ```
-This will print:**`1 2 5 10`**.
-Note that the **`if__name__`** assignment at the end of the code is missing an underscore and will result in an error when the code is run. The correct syntax is **`__name__`**, with two underscores on either side. This variable is a special built-in Python variable that is set to **`__main__`** when a Python script is run directly, and to the name of the module when a Python script is imported as a module. The if statement is used to check if the script is being run directly or imported as a module, and is typically used to specify code that should only be run when the script is run directly, and not when it is imported as a module.
+This will print:**`1 2 5 10`**. Note that the **`if__name__`** assignment at the end of the code is missing an underscore and will result in an error when the code is run. The correct syntax is **`__name__`**, with two underscores on either side. This variable is a special built-in Python variable that is set to **`__main__`** when a Python script is run directly, and to the name of the module when a Python script is imported as a module. The if statement is used to check if the script is being run directly or imported as a module, and is typically used to specify code that should only be run when the script is run directly, and not when it is imported as a module.
 ---
 ## gcd1.py
 **Code:**
