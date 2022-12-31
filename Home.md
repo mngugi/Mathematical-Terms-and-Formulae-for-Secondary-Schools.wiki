@@ -235,3 +235,47 @@ Then, the function enters a for loop that iterates over the range `1 to number+1
 Finally, the function returns `gcd`, which is the GCD of the three numbers. When the function is called with the initial values `330, 462, and 792`, it will return the GCD of these three numbers, which is `6`.
 
 To make the function more general and able to accept any number of arguments, you can change the function definition to def `findgcd(*args)` and modify the for loop to iterate over args instead of a fixed range. This will allow the function to work with any number of arguments.
+---
+lcm1.py
+Code:
+```python
+# -*- coding: utf-8 -*-
+"""
+Created on Sat Jun 22 13:14:45 2019
+Author:Mwangi
+Purpose: A program to get lcm using the math function
+"""
+import math 
+a = 15
+b = 20
+
+c = a * b
+num = math.gcd(15,20)
+
+lcm = c / num 
+
+print ('The leaat Common Multiple for 210, 630 is:', lcm)
+
+```
+The program imports the math module and uses the gcd function from it to calculate the greatest common divisor (GCD) of a and b, which are initialized to 15 and 20, respectively. The GCD is then stored in the num variable.
+
+Next, the program calculates the least common multiple (LCM) of a and b by multiplying a and b and dividing the result by num. The LCM is stored in the lcm variable and is printed to the console using the print function.
+
+When the program is run, it will print the LCM of `15` and `20`, which is `60`.
+
+Note that the lcm function in the math module can also be used to calculate the LCM of two or more numbers. For example, to calculate the LCM of `15, 20, and 30`, you can use the following code:
+
+Code
+```pytho
+import math
+
+a = 15
+b = 20
+c = 30
+
+lcm = math.lcm(a, b, c)
+
+print('The least common multiple for 15, 20, and 30 is:', lcm)
+```
+This will print the LCM of `15, 20, and 30`, which is `60`.
+
