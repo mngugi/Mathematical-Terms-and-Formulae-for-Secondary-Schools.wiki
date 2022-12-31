@@ -469,3 +469,45 @@ for i in range(4, 15, 2):
 ```
 
 This will print the even numbers from 4 to 14, one number per line.
+
+---
+
+## roundfunction.py
+**Code:**
+```python
+# -*- coding: utf-8 -*-
+"""
+Created on Sun Jun  9 20:47:20 2019
+Author:Sharad_Bhardwaj and mwangi  
+a simple program for rounding the nearest tens
+"""
+# Python3 code to round the given  
+# integer to a whole number  
+# which ends with zero. 
+
+# function to round the number 
+def round( n ): 
+
+    # Smaller multiple 
+    a = (n // 100) * 100
+
+    # Larger multiple 
+    b = a + 100
+
+    # Return of closest of two 
+    return (b if n - a > b - n else a) 
+
+# driver code 
+n = int(input("Enter Real Numbers >= 1 ... n : "))
+print(round(n)) 
+
+# This code is contributed by "Sharad_Bhardwaj".
+# The input value contributed mwangi 
+```
+The round function in this program takes a single argument `n`, which is the number to be rounded. The function calculates the nearest multiple of `100 to n` by using integer division and multiplication.
+
+The a variable is initialized to the smaller multiple of `100`, which is obtained by dividing `n by 100` and multiplying the result by 100. The b variable is initialized to the larger multiple of `100,` which is obtained by adding `100 to a`.
+
+Finally, the function returns the closest multiple of `100 to n` by using an `if` statement to compare the distance between n and a with the distance between `n` and `b`. If the distance between n and a is greater than the distance between `n` and `b`, the function returns `b`, otherwise it returns `a`.
+
+When the program is run, it will ask the user to enter a real number and print the nearest multiple of `100` to that number. For example, if the user enters the number `123.45`, the program will print `100`. If the user enters the number `456.78`, the program will print `500`.
