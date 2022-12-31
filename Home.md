@@ -77,3 +77,49 @@ print(is_factor)
 This will print **`False`** because **`4`** is not a factor of **`9`**.
 
 Note that the **`factor()`** function call at the end of the code is missing arguments and will result in an error when the code is run.
+---
+**Code:**
+```python
+# -*- coding: utf-8 -*-
+"""
+Spyder Editor
+Author : Mwangi
+Purpose : a factor function that allows positive integers input only
+"""
+def factor(j):
+   
+    for i in range(1, j+1):
+        if j % i == 0 :
+            print(i)
+            
+if__name__ = '__main__' 
+
+j = input('Enter integer number: ')
+j = float(j)
+
+if j> 0 and j.is_integer():
+        factor(int(j))
+else:
+        print('Incorrect! Enter a positive number:')       
+```
+This code defines a function called factor that takes one argument, **`j`**, and prints all the factors of **`j`**. The function uses a for loop to iterate over the range of numbers from **`1 to j+1`**, and the modulo operator **`(%)`** to check if each number in the range is a factor of **`j`**. If the remainder of **`j`** divided by the current number in the loop is **`0`**, then the current number is a factor of **`j`** and is printed.
+
+The code also has a block of code at the end that prompts the user to enter a number, **`j`**, and checks if it is a positive integer. If **`j`** is a positive integer, the factor function is called with **`j`** as an argument. If **`j`** is not a positive integer, a message is printed indicating that the input was incorrect.
+
+To use this function, you can call it and pass in a value for **`j`** as an argument. For example:
+
+**code**
+```python
+factor(6)
+```
+This will print:
+**`1 2 3 6`**
+
+**code**
+```python
+factor(10)
+```
+This will print:
+**`1 2 5 10`**
+
+Note that the **`if__name__`** assignment at the end of the code is missing an underscore and will result in an error when the code is run. The correct syntax is **`__name__`**, with two underscores on either side. This variable is a special built-in Python variable that is set to **`__main__`** when a Python script is run directly, and to the name of the module when a Python script is imported as a module. The if statement is used to check if the script is being run directly or imported as a module, and is typically used to specify code that should only be run when the script is run directly, and not when it is imported as a module.
