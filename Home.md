@@ -403,7 +403,7 @@ for i in range(0, 9):
     print (i) #prints 012345678
 
 ```
-The range function in Python returns a sequence of numbers, starting from 0 by default, and increments by 1 (also by default), and stops before a specified number.
+The range function in Python returns a sequence of numbers, starting from `0` by default, and increments by `1` (also by default), and stops before a specified number.
 
 In this program, the range function is called with the arguments `0` and `9`, which means that it will generate a sequence of numbers starting from `0` and ending before `9`. The for loop then iterates over this sequence of numbers and prints each number to the console using the print function.
 
@@ -425,4 +425,47 @@ for i in range(2, 9):
     print(i)
 ```
 
-This will print the numbers 2 through 8, one number per line.
+This will print the numbers `2 through 8,` one number per line.
+
+---
+
+## rangeofoddnumbers.py
+**Code:**
+```python
+# -*- coding: utf-8 -*-
+"""
+Spyder Editor
+Author : Mwangi
+Purpose : a simple program to print a range of odd numbers
+using a for loop
+"""
+
+# prints odd numbers from 3 to 15
+
+for i in range(3,15,2):
+    print(i) 
+
+```
+The range function in Python returns a sequence of numbers, starting from `0` by default, and increments by `1` (also by default), and stops before a specified number.
+
+In this program, the range function is called with the arguments `3, 15, and 2`, which means that it will generate a sequence of numbers starting from `3` and ending before `15`, with an increment of `2 `between each number. The for loop then iterates over this sequence of numbers and prints each number to the console using the print function.
+
+When the program is run, it will print the odd numbers from `3 to 15`, one number per line.
+
+Note that the range function has the following syntax:
+
+**Code**
+```python
+range(start, stop, step)
+```
+The `start` argument specifies the start of the sequence, the `stop` argument specifies the end of the sequence, and the `step` argument specifies the increment between numbers in the sequence.
+
+For example, to print the even numbers from `4 to 14,` you can use the following code:
+
+**Code**
+```python
+for i in range(4, 15, 2):
+    print(i)
+```
+
+This will print the even numbers from 4 to 14, one number per line.
