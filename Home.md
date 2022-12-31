@@ -126,8 +126,8 @@ This will print:
 **`1 2 5 10`**
 Note that the **`if__name__`** assignment at the end of the code is missing an underscore and will result in an error when the code is run. The correct syntax is **`__name__`**, with two underscores on either side. This variable is a special built-in Python variable that is set to **`__main__`** when a Python script is run directly, and to the name of the module when a Python script is imported as a module. The if statement is used to check if the script is being run directly or imported as a module, and is typically used to specify code that should only be run when the script is run directly, and not when it is imported as a module.
 ---
-gcd1.py
-Code:
+## gcd1.py
+**Code:**
 ```python
 # -*- coding: utf-8 -*-
 """
@@ -139,17 +139,14 @@ import math
 number = math.gcd(210,630)
 print ('The Greatest Common Divisor for 210, 630 is:',number)
 ```
+
 This code imports the math module and uses the **`gcd()`** function from the math module to calculate the greatest common divisor (GCD) of 210 and 630. The GCD is the largest number that divides both 210 and 630 without a remainder.
-
 The gcd() function takes two arguments and returns their GCD. In this case, the GCD of 210 and 630 is 30, so the code prints:
-
 The Greatest Common Divisor for **`210, 630 is: 30`**
-
 The GCD is also known as the highest common factor **`(HCF)`**. In this context, the term GCD and HCF are used interchangeably.
-
 You can use this code to calculate the GCD of other numbers by replacing the values of **`210`** and **`630`** with the desired numbers. For example:
 
-Code
+**Code**
 ```python
 number = math.gcd(24, 36)
 print ('The Greatest Common Divisor for 24, 36 is:',number)
