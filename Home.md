@@ -45,7 +45,7 @@ the number is divisible by **`11`** False. This program can be modified to check
 ---
 ## factors.py
 **Code:**
-```
+```python
 # -*- coding: utf-8 -*-
 """
 Spyder Editor
@@ -64,13 +64,13 @@ This code defines a function called factor that takes two arguments, **`a`** and
 To use this function, you need to call it and pass in values for **`a`** and **`b`** as arguments. For example:
 
 **Code**
-```
+```python
 is_factor = factor(3, 9)
 print(is_factor)
 This will print True because **`3`** is a factor of **`9`**.
 ```
 **Code**
-```
+```python
 is_factor = factor(4, 9)
 print(is_factor)
 ```
