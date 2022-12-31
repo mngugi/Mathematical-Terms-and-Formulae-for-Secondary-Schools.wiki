@@ -387,3 +387,42 @@ num2words(456.78, to='currency')
 
 ```
 This will print the string "four hundred fifty-six dollars and seventy-eight cents".
+
+## simpleRange1.py
+**Code:**
+```python
+# -*- coding: utf-8 -*-
+"""
+Spyder Editor
+Author : Mwangi
+Purpose : a simple program to print a range of 9 numbers
+using a for loop
+"""
+
+for i in range(0, 9):
+    print (i) #prints 012345678
+
+```
+The range function in Python returns a sequence of numbers, starting from 0 by default, and increments by 1 (also by default), and stops before a specified number.
+
+In this program, the range function is called with the arguments `0` and `9`, which means that it will generate a sequence of numbers starting from `0` and ending before `9`. The for loop then iterates over this sequence of numbers and prints each number to the console using the print function.
+
+When the program is run, it will print the numbers `0 through 8`, one number per line.
+
+Note that the range function has the following syntax:
+
+**Copy code**
+```python
+range(start, stop, step)
+```
+The `start` argument specifies the start of the sequence, the `stop` argument specifies the end of the sequence, and the `step` argument specifies the increment between numbers in the sequence.
+
+For example, to print the numbers 2 through 8, you can use the following code:
+
+**Code**
+```python
+for i in range(2, 9):
+    print(i)
+```
+
+This will print the numbers 2 through 8, one number per line.
