@@ -314,3 +314,35 @@ p.number_to_words(12345698, lang='fr')
 
 ```
 This will print the string "douze million trois cent quarante-cinq mille six cent quatre-vingt-dix-huit".
+
+---
+
+## n2w.py
+**Code**
+
+```python
+# -*- coding: utf-8 -*-
+"""
+Created on Sun Jun  9 20:47:20 2019
+Author: mwangi ngugi
+Purpose : a simple program to convert numbers into words using n2w function 
+"""
+# pip install n2w
+
+import n2w
+print(n2w.convert(123456789))
+
+```
+The convert function from the n2w module converts a number into words. The function takes a single argument, which is the number to be converted.
+
+In this program, the convert function is called with the argument `123456789`. When the program is run, it will print the string "one hundred twenty-three million four hundred fifty-six thousand seven hundred eighty-nine".
+
+Note that the n2w module also provides a convert_to_currency function that can convert a number into words in the form of a currency. For example, to convert the number 12345.67 into the string "one hundred twenty-three thousand four hundred fifty dollars and sixty-seven cents", you can use the following code:
+
+**Code**
+```python
+import n2w
+
+print(n2w.convert_to_currency(12345.67))
+
+```
