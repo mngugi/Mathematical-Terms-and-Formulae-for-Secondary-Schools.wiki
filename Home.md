@@ -187,10 +187,10 @@ The function `Findgcd` takes three arguments `x, y,` and `z` and calculates the 
 
 The Euclidean algorithm is an efficient method for finding the greatest common divisor (GCD) of two or more numbers. It works by repeatedly applying the following steps:
 <ul>
-<li>Divide the larger number by the smaller number and find the remainder.</li>
-<li>If the remainder is zero, the smaller number is the GCD.</li>
-<li>If the remainder is non-zero, repeat the process with the smaller number and the remainder.</li>
-<li>In the function `Findgcd`, the variables `x, y,` and z are initialized to the values `210, 420`, and `630`, respectively. The function then enters a while loop that continues until` y` is zero. </li>
+<li> Divide the larger number by the smaller number and find the remainder.</li>
+<li> If the remainder is zero, the smaller number is the GCD.</li>
+<li> If the remainder is non-zero, repeat the process with the smaller number and the remainder.</li>
+<li> In the function `Findgcd`, the variables `x, y,` and z are initialized to the values `210, 420`, and `630`, respectively. The function then enters a while loop that continues until` y` is zero. </li>
 </ul>
 Inside the while loop, the values of `x` and `y` are swapped and `x` is updated to be the remainder of `x` divided by `y`. This is done using the line `x, y = y, x % y`. The same process is repeated for `x` and `z`, with `x` being updated to the remainder of `x` divided by `z` using the line `x, z = z, x % z`.
 
@@ -235,9 +235,10 @@ Then, the function enters a for loop that iterates over the range `1 to number+1
 Finally, the function returns `gcd`, which is the GCD of the three numbers. When the function is called with the initial values `330, 462, and 792`, it will return the GCD of these three numbers, which is `6`.
 
 To make the function more general and able to accept any number of arguments, you can change the function definition to def `findgcd(*args)` and modify the for loop to iterate over args instead of a fixed range. This will allow the function to work with any number of arguments.
----
-lcm1.py
-Code:
+
+
+## lcm1.py
+**Code:**
 ```python
 # -*- coding: utf-8 -*-
 """
